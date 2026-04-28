@@ -7,5 +7,12 @@ public class StackQueueMain {
         stack.push(30);
         stack.push(56);
         stack.display();
+
+        System.out.println("UC2: Peak and pop from the Stack till it is empty");
+        while (!stack.isEmpty()) {
+            System.out.println("Peek: " + stack.peek());
+            System.out.println("Pop: " + stack.pop());
+            stack.display();
+        }
     }
 }
