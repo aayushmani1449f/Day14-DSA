@@ -14,5 +14,12 @@ public class StackQueueMain {
             System.out.println("Pop: " + stack.pop());
             stack.display();
         }
+
+        System.out.println("UC3: Create a Queue of 56->30->70");
+        Queue<Integer> queue = new Queue<>();
+        queue.enqueue(56);
+        queue.enqueue(30);
+        queue.enqueue(70);
+        queue.display();
     }
 }
