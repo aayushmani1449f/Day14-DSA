@@ -9,6 +9,14 @@ public class Queue<T extends Comparable<T>> {
         linkedList.append(data);
     }
 
+    public T dequeue() {
+        return linkedList.pop();
+    }
+
+    public boolean isEmpty() {
+        return linkedList.head == null;
+    }
+
     public void display() {
         linkedList.display();
     }
