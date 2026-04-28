@@ -25,18 +25,14 @@ public class LinkedList<T> {
     }
 
     public void insertAfter(T searchData, T insertData) {
-        Node<T> temp = head;
-        while (temp != null) {
-            if (temp.data.equals(searchData)) {
-                Node<T> newNode = new Node<>(insertData);
-                newNode.next = temp.next;
-                temp.next = newNode;
-                if (newNode.next == null) {
-                    tail = newNode;
-                }
-                break;
+        Node<T> searchedNode = search(searchData);
+        if (searchedNode != null) {
+            Node<T> newNode = new Node<>(insertData);
+            newNode.next = searchedNode.next;
+            searchedNode.next = newNode;
+            if (newNode.next == null) {
+                tail = newNode;
             }
-            temp = temp.next;
         }
     }
 
