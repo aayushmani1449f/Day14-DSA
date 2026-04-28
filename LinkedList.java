@@ -40,6 +40,15 @@ public class LinkedList<T> {
         }
     }
 
+    public T pop() {
+        if (head == null) {
+            return null;
+        }
+        T poppedData = head.data;
+        head = head.next;
+        return poppedData;
+    }
+
     public void display() {
         Node<T> temp = head;
         while (temp != null) {

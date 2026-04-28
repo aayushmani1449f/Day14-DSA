@@ -18,5 +18,13 @@ public class Main {
         linkedList3.append(70);
         linkedList3.insertAfter(56, 30);
         linkedList3.display();
+
+        System.out.println("UC5: Delete the first element");
+        LinkedList<Integer> linkedList4 = new LinkedList<>();
+        linkedList4.append(56);
+        linkedList4.append(30);
+        linkedList4.append(70);
+        linkedList4.pop();
+        linkedList4.display();
     }
 }
