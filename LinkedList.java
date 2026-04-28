@@ -76,6 +76,40 @@ public class LinkedList<T> {
         return null;
     }
 
+    public void delete(T data) {
+        if (head == null) {
+            return;
+        }
+        if (head.data.equals(data)) {
+            head = head.next;
+            if (head == null) {
+                tail = null;
+            }
+            return;
+        }
+        Node<T> temp = head;
+        while (temp.next != null) {
+            if (temp.next.data.equals(data)) {
+                temp.next = temp.next.next;
+                if (temp.next == null) {
+                    tail = temp;
+                }
+                return;
+            }
+            temp = temp.next;
+        }
+    }
+
+    public int size() {
+        int count = 0;
+        Node<T> temp = head;
+        while (temp != null) {
+            count++;
+            temp = temp.next;
+        }
+        return count;
+    }
+
     public void display() {
         Node<T> temp = head;
         while (temp != null) {
