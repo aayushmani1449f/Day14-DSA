@@ -11,5 +11,12 @@ public class Main {
         linkedList2.append(30);
         linkedList2.append(70);
         linkedList2.display();
+
+        System.out.println("UC4: Insert 30 between 56 and 70");
+        LinkedList<Integer> linkedList3 = new LinkedList<>();
+        linkedList3.append(56);
+        linkedList3.append(70);
+        linkedList3.insertAfter(56, 30);
+        linkedList3.display();
     }
 }
