@@ -34,5 +34,13 @@ public class Main {
         linkedList5.append(70);
         linkedList5.popLast();
         linkedList5.display();
+
+        System.out.println("UC10: Create Ordered Linked List in ascending order");
+        SortedLinkedList<Integer> sortedLinkedList = new SortedLinkedList<>();
+        sortedLinkedList.add(56);
+        sortedLinkedList.add(30);
+        sortedLinkedList.add(40);
+        sortedLinkedList.add(70);
+        sortedLinkedList.display();
     }
 }

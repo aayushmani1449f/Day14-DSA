@@ -1,4 +1,4 @@
-public class LinkedList<T> {
+public class LinkedList<T extends Comparable<T>> {
     public Node<T> head;
     public Node<T> tail;
 
