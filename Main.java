@@ -26,5 +26,13 @@ public class Main {
         linkedList4.append(70);
         linkedList4.pop();
         linkedList4.display();
+
+        System.out.println("UC6: Delete the last element");
+        LinkedList<Integer> linkedList5 = new LinkedList<>();
+        linkedList5.append(56);
+        linkedList5.append(30);
+        linkedList5.append(70);
+        linkedList5.popLast();
+        linkedList5.display();
     }
 }

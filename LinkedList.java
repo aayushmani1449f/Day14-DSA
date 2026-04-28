@@ -49,6 +49,26 @@ public class LinkedList<T> {
         return poppedData;
     }
 
+    public T popLast() {
+        if (head == null) {
+            return null;
+        }
+        if (head.next == null) {
+            T poppedData = head.data;
+            head = null;
+            tail = null;
+            return poppedData;
+        }
+        Node<T> temp = head;
+        while (temp.next.next != null) {
+            temp = temp.next;
+        }
+        T poppedData = temp.next.data;
+        temp.next = null;
+        tail = temp;
+        return poppedData;
+    }
+
     public void display() {
         Node<T> temp = head;
         while (temp != null) {
